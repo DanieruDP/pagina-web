@@ -1,0 +1,203 @@
+---
+name: L'Écrin Minimal
+colors:
+  surface: '#faf9f7'
+  surface-dim: '#dadad8'
+  surface-bright: '#faf9f7'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#f4f3f1'
+  surface-container: '#efeeec'
+  surface-container-high: '#e9e8e6'
+  surface-container-highest: '#e3e2e0'
+  on-surface: '#1a1c1b'
+  on-surface-variant: '#444748'
+  inverse-surface: '#2f3130'
+  inverse-on-surface: '#f1f1ef'
+  outline: '#747878'
+  outline-variant: '#c4c7c7'
+  surface-tint: '#5f5e5e'
+  primary: '#000000'
+  on-primary: '#ffffff'
+  primary-container: '#1c1b1b'
+  on-primary-container: '#858383'
+  inverse-primary: '#c8c6c5'
+  secondary: '#5e5e5e'
+  on-secondary: '#ffffff'
+  secondary-container: '#e3e2e2'
+  on-secondary-container: '#646464'
+  tertiary: '#000000'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#1c1c18'
+  on-tertiary-container: '#86847e'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#e5e2e1'
+  primary-fixed-dim: '#c8c6c5'
+  on-primary-fixed: '#1c1b1b'
+  on-primary-fixed-variant: '#474646'
+  secondary-fixed: '#e3e2e2'
+  secondary-fixed-dim: '#c7c6c6'
+  on-secondary-fixed: '#1b1c1c'
+  on-secondary-fixed-variant: '#464747'
+  tertiary-fixed: '#e6e2db'
+  tertiary-fixed-dim: '#cac6bf'
+  on-tertiary-fixed: '#1c1c18'
+  on-tertiary-fixed-variant: '#484742'
+  background: '#faf9f7'
+  on-background: '#1a1c1b'
+  surface-variant: '#e3e2e0'
+typography:
+  display-lg:
+    fontFamily: Inter
+    fontSize: 3.5rem
+    fontWeight: '300'
+    lineHeight: 3.75rem
+    letterSpacing: -0.04em
+  display-lg-mobile:
+    fontFamily: Inter
+    fontSize: 2.25rem
+    fontWeight: '300'
+    lineHeight: 2.5rem
+    letterSpacing: -0.03em
+  headline-lg:
+    fontFamily: Inter
+    fontSize: 2rem
+    fontWeight: '400'
+    lineHeight: 2.375rem
+    letterSpacing: -0.025em
+  headline-md:
+    fontFamily: Inter
+    fontSize: 1.5rem
+    fontWeight: '400'
+    lineHeight: 1.875rem
+    letterSpacing: -0.02em
+  headline-sm:
+    fontFamily: Inter
+    fontSize: 1.125rem
+    fontWeight: '500'
+    lineHeight: 1.5rem
+    letterSpacing: -0.01em
+  body-lg:
+    fontFamily: Inter
+    fontSize: 1rem
+    fontWeight: '400'
+    lineHeight: 1.625rem
+    letterSpacing: -0.005em
+  body-md:
+    fontFamily: Inter
+    fontSize: 0.875rem
+    fontWeight: '400'
+    lineHeight: 1.375rem
+    letterSpacing: 0em
+  body-sm:
+    fontFamily: Inter
+    fontSize: 0.75rem
+    fontWeight: '400'
+    lineHeight: 1.125rem
+    letterSpacing: 0.01em
+  label-lg:
+    fontFamily: Inter
+    fontSize: 0.875rem
+    fontWeight: '500'
+    lineHeight: 1.25rem
+    letterSpacing: 0.02em
+  label-md:
+    fontFamily: Inter
+    fontSize: 0.75rem
+    fontWeight: '500'
+    lineHeight: 1rem
+    letterSpacing: 0.04em
+  label-caps:
+    fontFamily: Inter
+    fontSize: 0.6875rem
+    fontWeight: '600'
+    lineHeight: 0.875rem
+    letterSpacing: 0.08em
+rounded:
+  sm: 0.25rem
+  DEFAULT: 0.5rem
+  md: 0.75rem
+  lg: 1rem
+  xl: 1.5rem
+  full: 9999px
+spacing:
+  gutter: 1rem
+  gutter-tablet: 1.5rem
+  margin: 1.25rem
+  margin-tablet: 2rem
+  margin-desktop: 3rem
+  space-2xs: 0.25rem
+  space-xs: 0.5rem
+  space-sm: 0.75rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2rem
+  space-2xl: 3rem
+  space-3xl: 4.5rem
+---
+
+## Brand & Style
+The design system embodies an ultra-premium, quiet-luxury editorial philosophy inspired by minimalist architecture and haute couture boutiques. It combines Apple’s disciplined system precision with the tactile, deliberate warmth of fashion houses like The Row and Lemaire. 
+
+The aesthetic is characterized by expansive whitespace, quiet ecru and warm-gray undertones, stark pitch-black contrasts, and meticulous typographic hierarchy. Interactions evoke calm confidence, effortless navigation, and optical weightlessness.
+
+## Colors
+The palette relies on stark binary tension resolved through warm ecru intermediates:
+- **Primary (`#111111`)**: Deep pitch black. Used for high-impact headlines, primary interactive elements, and focused active states.
+- **Secondary (`#767676`)**: Muted slate gray. Used for metadata, secondary captions, subtle iconography, and disabled states.
+- **Tertiary (`#EAE6DF`)**: Soft warm sand. Used for structural hair-thin dividers, active pill backgrounds, and micro-badges.
+- **Neutral (`#F9F8F6`)**: Subtle off-white canvas. Establishes a warm, gallery-like backdrop superior to raw clinical white.
+- **Pure White (`#FFFFFF`)**: Reserved strictly for floating modal surfaces, elevated sheets, and product framing viewports.
+
+## Typography
+Typography is treated as the primary sculptural element of the interface. Inter is configured with precise optical kerning and light weights:
+- Use `display-lg` and `display-lg-mobile` exclusively for thematic lookbooks, seasonal launches, and empty states.
+- Optical tracking narrows progressively as font scale increases (`-0.04em` down to `-0.01em` on headlines) to emulate bespoke Swiss type found in high-end print.
+- `label-caps` must always be paired with `text-transform: uppercase` for product tags, category descriptors, and navigational badges.
+
+## Layout & Spacing
+The layout follows an asymmetrical fluid rhythm optimized for vertical scrolling and full-bleed imagery:
+- **Mobile Grid**: 4 columns with `1rem` gutters and `1.25rem` outer canvas margin. Elements favor full-width hero viewports or 2-column staggered product discovery tiles.
+- **Tablet / Large Handhelds**: 8 columns with `1.5rem` gutters and `2rem` margins. Product grids switch to a balanced 3-column architecture.
+- **Vertical Spacing Rhythm**: Generous whitespace between content groups. Use `space-2xl` between distinct catalog collections and `space-3xl` between major editorial chapters to maintain airy, museum-grade balance.
+
+## Elevation & Depth
+Elevation is articulated through tonal layering and material translucency rather than drop shadows:
+- **Tonal Layers**: The canvas uses `#F9F8F6`, layering cards in `#FFFFFF` or `#F3F1EC` with 0.5px hairline borders (`#EAE6DF`).
+- **Glassmorphism**: Sticky navigation bars and floating bottom sheets use `rgba(249, 248, 246, 0.8)` with a `20px` background blur (`backdrop-filter: blur(20px)`), producing Apple-like frosted transparency.
+- **Ambient Shadows**: Restricted to floating checkout buttons and modal sheets. Ambient shadows use `0 12px 32px rgba(17, 17, 17, 0.04)` to ensure zero harsh artificial drop lines.
+
+## Shapes
+Shapes strike a balance between tailored architectural edges and ergonomic soft curvature:
+- Base elements (input boxes, tiles, cards) apply a controlled `0.5rem` (`roundedness: 2`).
+- Large dialogs and persistent bottom sheets apply `rounded-xl` (`1.5rem`).
+- Interactive micro-elements (size selection, filter chips, action pills) use complete circular pill shapes (`9999px`) to provide tactile affordance against rectilinear product imagery.
+
+## Components
+
+### Buttons
+- **Primary**: Solid `#111111` pill (`height: 52px`), white `label-lg` typography, no visible border. Pressed state scales smoothly to `0.98` with subtle opacity reduction to `0.9`.
+- **Secondary / Ghost**: Pure transparent background with a hairline border (`0.5px solid #111111`) or solid `#F3F1EC` background with pitch black text.
+- **Pill Size**: Height matches standard touch targets (`44px` to `52px`) with generous horizontal padding (`space-lg`).
+
+### Product Tiles & Cards
+- **Product Tiles**: Borderless or framed with a `0.5px` border in `#EAE6DF`. Imagery uses a `3:4` or `4:5` portrait aspect ratio against an ecru neutral background. Typography is placed strictly beneath the image with flush alignment.
+- **Store Locator Cards**: `#FFFFFF` background, inset padding `space-md`, accompanied by a minimal pill badge indicating radial distance (e.g., `1.2 km`) rendered in `label-caps` on `#F3F1EC`.
+
+### Chips & Size Selectors
+- **Size Selector**: Circular or elongated pill shapes (`min-width: 44px`, `height: 44px`).
+  - *Inactive*: `#FFFFFF` with `0.5px solid #EAE6DF` and `#111111` text.
+  - *Selected*: Solid `#111111` with `#FFFFFF` text.
+  - *Unavailable*: `#F9F8F6` background with strikethrough text and `#767676` tone.
+
+### Search Bar & Inputs
+- **Search Bar**: Pill-shaped container (`height: 44px`), background `#F3F1EC`, placeholder text in `#767676` using `body-md`, flanked by an ultra-thin 1px stroke search glyph. No outer border in resting state; subtle `#111111` hairline stroke on focus.
+- **Form Inputs**: Understated bottom-border-only style (`1px solid #EAE6DF`) or full enclosure with `roundedness: 2` in `#FFFFFF`. Floating micro-labels render in `label-caps`.
+
+### Checkboxes & Radio Buttons
+- **Selection Controls**: Minimalist circular rings with a 1.25px outline. Selected state fills with `#111111` containing an interior white dot (radio) or razor-thin white check icon (checkbox).
+
+### Tab Navigation
+- **Bottom Navigation Bar**: Translucent ecru glass (`rgba(249, 248, 246, 0.82)`) with a top hairline stroke (`0.5px solid #EAE6DF`). Linear outline icons (`1.25px` stroke weight). Active tab displays a solid `#111111` fill or accent dot indicator directly beneath the icon.

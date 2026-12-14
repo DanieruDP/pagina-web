@@ -1,0 +1,6 @@
+{
+  "name": "L'Écrin Minimal",
+  "description": "Quiet-luxury haute couture atelier, seasonal lookbook, catalog, and boutique appointments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
